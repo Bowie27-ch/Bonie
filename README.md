@@ -4,6 +4,30 @@ M.S. Software Engineering student at Carnegie Mellon University Silicon Valley w
 
 [LinkedIn](https://www.linkedin.com/in/guobin-shi-857910420/) · [Email](mailto:guobins@andrew.cmu.edu) · Mountain View, California
 
+Seeking Summer 2027 Software Engineering or ML Engineering internships.
+
+## Fall 2026 at CMU
+
+Course projects built in team repositories that are private under course policy. Descriptions and results are summarized here; code walkthroughs are available on request.
+
+### Emergency Social Network — Full-Stack Web Application
+
+`Node.js` `Express` `MongoDB` `JavaScript` `Server-Sent Events` `JWT` `Jest` `OpenAPI` `GitHub Actions`
+
+Full-stack developer on a 5-person Agile team building an emergency social network over five iterations on a layered routes–controllers–models–DAO architecture. I authored 36 commits (~14K lines added) across join, login/logout, private chat, announcements, emergency equipment lending and user-profile administration; secured sessions with bcrypt and JWT in HttpOnly/SameSite cookies with server-enforced role privileges; delivered real-time chat and announcements with the Observer pattern and Server-Sent Events; and documented the REST API with Swagger UI. I also expanded unit coverage in the team's ~500-case Jest suite and refactored complex units against Sigrid maintainability analysis in CI.
+
+### Reliable LLM-Based Code Vulnerability Detection
+
+`Python` `Google Vertex AI` `Gemini` `JSON Schema` `Evaluation`
+
+Pipeline lead on a 2-person research project. A two-stage pipeline makes a binary safe/vulnerable decision for a C/C++ function, then classifies the CWE only for vulnerable code, with both stages enforced by JSON response schemas. In a paired 100-function experiment (DiverseVul-derived, 5 CWE classes), the parse-valid output rate rose from 12% for the free-form baseline to 100%, with 61.9% precision, 52.0% recall and 56.5% binary F1. Every run logs prompts, raw responses, parser hashes and Git revisions for reproducibility.
+
+### FormCheck — AI Exercise-Form Feedback
+
+`Python` `FastAPI` `React` `MediaPipe` `scikit-learn` `LightGBM` `Docker`
+
+A 5-person team system that assesses exercise form from video for five exercises, with a FastAPI service, React UI and optional local LLM feedback. I added the forward lunge (EC3D) as the fifth exercise: projected multi-view poses, 153 body-normalized features and noise-augmented training raised held-out-person macro-F1 from 0.754 to 0.776 on clean inputs and from 0.701 to 0.765 on noisy inputs. I also built the automatic exercise-routing experience in the web app and ran augmentation studies under predeclared adoption rules.
+
 ## Featured Projects
 
 ### [Vision-Guided Pick-and-Place with Franka Panda](https://github.com/Bowie27-ch/Bonie/tree/main/projects/robotics/franka-vision-pick-place)
@@ -36,10 +60,12 @@ H. Yang, Y. Lei, J. Hu, and G. Shi, “Aerodynamic optimization of an externally
 
 ## Technology
 
-- **Languages:** Python, JavaScript, HTML/CSS, C
-- **Machine learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, SVM, YOLOv8, nnU-Net v2, Grad-CAM
+- **Languages:** Python, JavaScript, HTML/CSS, C, SQL
+- **Backend and web:** Node.js, Express, FastAPI, REST APIs, Server-Sent Events, MongoDB, React, Vue.js
+- **Testing and DevOps:** Jest, pytest, Git, GitHub Actions, Docker, OpenAPI/Swagger, Render, Linux
+- **Machine learning and LLMs:** PyTorch, TensorFlow, scikit-learn, LightGBM, XGBoost, YOLOv8, nnU-Net v2, Grad-CAM, Google Vertex AI (Gemini)
 - **Robotics:** ROS 2, MoveIt 2, Gazebo, OMPL, TF2, ros2_control
-- **Software:** Linux, Git, Vue.js, PyQt, Unity, 3D Slicer
+- **Other:** PyQt, Unity, 3D Slicer
 
 ## Education
 
